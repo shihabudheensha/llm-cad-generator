@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environment
+.env
+cad-gen/
+*.egg-info/
+
+# Outputs (reviewer generates their own)
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db
