@@ -1,0 +1,1 @@
+a rectangular base plate of length 80mm width 40mm and thickness 8mm with four corner holes of diameter 5mm 
