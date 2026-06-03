@@ -1,0 +1,11 @@
+# Install CadQuery first via conda:
+# conda env create -f environment.yml
+# conda activate cad-gen
+#
+# Then run:
+# pip install -r requirements.txt
+ollama==0.6.2
+python-dotenv==1.2.2
+pytest==9.0.3
+streamlit==1.45.1
+streamlit-stl==0.0.4

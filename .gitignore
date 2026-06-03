@@ -9,7 +9,7 @@ __pycache__/
 cad-gen/
 *.egg-info/
 
-# Outputs (reviewer generates their own)
+# Outputs
 outputs/
 
 # OS
